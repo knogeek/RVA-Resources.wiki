@@ -1,5 +1,6 @@
 Welcome to the RVA resources wiki! We'll be publishing more about the project as we work on it. For now, we met today (24-Feb-2016) to discuss initial design ideas. Some highlights:
-* IMPORTANT! Active branch is DEV. Please do not publish to Master. Use DEV until we get far enough to need TEST or Release.
+
+• IMPORTANT! Active branch is DEV. Please do not publish to Master. Use DEV until we get far enough to need TEST or Release.
 
 • The project seeks to build a mobile-focused web site which answers this question: "Who does what services in a given geographic area?"
 
